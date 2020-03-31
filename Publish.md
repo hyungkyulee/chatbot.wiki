@@ -195,5 +195,19 @@ You quickly put together an HTML file that you can use to test your bot. The poo
 3) move app directory : 'dropdown menu' at the left top of the slack workspace -> settings & administration -> manage apps
 4) move to slack api (https://api.slack.com/) : 'build' at the right top
 5) 'Building Slack apps' on the left menu -> 'lean more' -> https://api.slack.com/authentication/basics
-6) 'create a new slack app' -> 'Create New App' -> create 'app name' and select the workspace team name to link
-4) 
+6) 'create a new slack app' -> 'Create New App' -> create 'app name' and select the workspace team name to link -> 'create app'
+7) 'Bot users' on slak api site (메뉴 사라짐)
+8) 'Interactivity & Shortcuts' -> enable 'Interactive Message' -> fill up the 'Request URL' with "https://slack.com" -> save changes
+9) 'Basic Information' -> copy the 'Client Id', Client secret', and 'Verification Token'
+10) move to 'AWS Lex' -> select 'Bot' -> 'Slack'
+11) fill up the form with the below -> Active
+   - Channel Name: [Slack App Name]
+   - Description
+   - Alias: [select the published alias]
+   - client id: [client id from slack]
+   - client secret: 
+   - verification token
+12) Copy the OAuth Url from Slack channel of AWS Lex to Slack
+13) 'OAuth & Permission' on Slack Api menu -> Add New redirect url -> copy the OAuth Url from 12) -> Save Url
+14) Read/Write permission setting : Add an OAuth Scope -> select 'chat:write as a [bot name]' -> select 'team:read for a [bot workspace]'
+
