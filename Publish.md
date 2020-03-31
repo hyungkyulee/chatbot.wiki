@@ -215,5 +215,4 @@ You quickly put together an HTML file that you can use to test your bot. The poo
 17) 'Event Subscriptions on Slack Api menu -> enable Events -> copy 15) to Request Url field -> Add Workspace events -> select 'message:im' -> save changes
 18) 'Manage distribution' on Slack Api menu -> Add to Slack -> Allow -> you can see the added bot on the 'Apps' menu of Slack workspace
 
-https://user-images.githubusercontent.com/59367560/78082949-21fcb480-73ac-11ea-9174-dfef4d5f42e3.png
-
+![](https://user-images.githubusercontent.com/59367560/78082949-21fcb480-73ac-11ea-9174-dfef4d5f42e3.png)
