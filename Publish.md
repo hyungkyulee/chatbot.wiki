@@ -207,7 +207,13 @@ You quickly put together an HTML file that you can use to test your bot. The poo
    - client id: [client id from slack]
    - client secret: 
    - verification token
-12) Copy the OAuth Url from Slack channel of AWS Lex to Slack
+12) Copy the OAuth Url from Slack channel of AWS Lex to OAuth/Permission of Slack App
 13) 'OAuth & Permission' on Slack Api menu -> Add New redirect url -> copy the OAuth Url from 12) -> Save Url
 14) Read/Write permission setting : Add an OAuth Scope -> select 'chat:write as a [bot name]' -> select 'team:read for a [bot workspace]'
+15) Copy the Postback Url from slack channel of AWS Lex to Interactive message of Slack App
+16) 'Interactivity & Shorcuts' on Slack Api menu -> copy the Postback Url from 15) -> Save changes
+17) 'Event Subscriptions on Slack Api menu -> enable Events -> copy 15) to Request Url field -> Add Workspace events -> select 'message:im' -> save changes
+18) 'Manage distribution' on Slack Api menu -> Add to Slack -> Allow -> you can see the added bot on the 'Apps' menu of Slack workspace
+
+
 
