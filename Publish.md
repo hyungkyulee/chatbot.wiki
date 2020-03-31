@@ -1,6 +1,6 @@
-# AWS Cognito Identity Pool
+## Website by AWS Cognito Identity Pool
 
-## for Javascript 
+### for Javascript 
 
 You get the pool ID that you need for the JavaScript you will use to integrate the bot.
 ```
@@ -184,4 +184,16 @@ You quickly put together an HTML file that you can use to test your bot. The poo
 </html>
 ```
 
-## Class: AWS.CognitoIdentity
+### Class: AWS.CognitoIdentity
+
+
+## Slack by Alack API
+
+### Configure development environment
+1) go to slack webiset : https://slack.com/signin
+2) create a new workspace link : https://slack.com/create#teamname
+3) move app directory : 'dropdown menu' at the left top of the slack workspace -> settings & administration -> manage apps
+4) move to slack api (https://api.slack.com/) : 'build' at the right top
+5) 'Building Slack apps' on the left menu -> 'lean more' -> https://api.slack.com/authentication/basics
+6) 'create a new slack app' -> 'Create New App' -> create 'app name' and select the workspace team name to link
+4) 
